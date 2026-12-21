@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Diamond outer link frame -->
+  <path
+    d="M28.4 6.6a5.1 5.1 0 0 1 7.2 0l21.8 21.8a5.1 5.1 0 0 1 0 7.2L35.6 57.4a5.1 5.1 0 0 1-7.2 0L6.6 35.6a5.1 5.1 0 0 1 0-7.2L28.4 6.6Z"
+    stroke="#FFFFFF"
+    stroke-width="4.4"
+    stroke-linejoin="round"
+  />
+  <!-- Interlocking chain & upward-right directional arrow -->
+  <path
+    d="M21 35.5 31.5 25M24.5 42.5 39 28M29.5 23.5H40.5V34.5"
+    stroke="#FFFFFF"
+    stroke-width="4.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
